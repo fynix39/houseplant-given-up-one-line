@@ -1,0 +1,1 @@
+{"description":"One line from a houseplant that has given up, written to /output/entry.txt.","license":"MIT","name":"houseplant-given-up-one-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
